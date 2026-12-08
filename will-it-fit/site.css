@@ -1,0 +1,3 @@
+@import url('/app-support.css');
+:root{color-scheme:light;background:#f3f6ff;color:#152139;font-family:system-ui,-apple-system,sans-serif}
+main{max-width:48rem;padding-top:3.5rem}h1{font-weight:800;letter-spacing:-.055em}h2{color:#152139}p,li{color:#53617a}a{color:#1464e9}.back{font-size:.9rem}.icon{box-shadow:0 12px 40px #203d6010}header{padding-bottom:1.5rem;border-bottom:1px solid #dce5f4;margin-bottom:2rem}.eyebrow{color:#1464e9;font-size:.78rem;letter-spacing:.12em;font-weight:750;text-transform:uppercase}.note{padding:1rem 1.3rem;border-radius:1rem;background:#e6edfb}section{margin:2rem 0}footer{border-top:1px solid #dce5f4;margin-top:3rem;padding-top:1.5rem;font-size:.9rem}nav{gap:1.5rem}a:focus-visible{outline:3px solid #1464e9;outline-offset:4px}
